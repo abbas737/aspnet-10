@@ -1,0 +1,6 @@
+@ASP.NET_10_TaskFlow_Pagination_Filtering_Ordering_HostAddress = http://localhost:5131
+
+GET {{ASP.NET_10_TaskFlow_Pagination_Filtering_Ordering_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

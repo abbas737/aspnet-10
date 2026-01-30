@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ASP.NET 09 TaskFlow</name>
+    </assembly>
+    <members>
+        <member name="M:ASP.NET_09_TaskFlow.Controllers.ProjectsController.Create(ASP.NET_09_TaskFlow.DTOs.Project_DTOs.CreateProjectDto)">
+            <summary>
+            Creates a new project
+            </summary>
+            <param name="createprojectDto">The payload used used to create project</param>
+            <returns>The created project wrapped in ProjectResponseDto</returns>
+        </member>
+        <member name="T:ASP.NET_09_TaskFlow.DTOs.Project_DTOs.CreateProjectDto">
+            <summary>
+            DTO for create project 
+            Use in POST requests
+            </summary>
+        </member>
+        <member name="P:ASP.NET_09_TaskFlow.DTOs.Project_DTOs.CreateProjectDto.Name">
+            <summary>
+            Project name 
+            </summary>
+            <example>My new project </example>
+        </member>
+        <member name="P:ASP.NET_09_TaskFlow.DTOs.Project_DTOs.CreateProjectDto.Description">
+            <summary>
+            Project Description 
+            </summary>
+            <example>My Description for my project </example>
+        </member>
+        <member name="T:ASP.NET_09_TaskFlow.Migrations.Initial">
+            <inheritdoc />
+        </member>
+        <member name="M:ASP.NET_09_TaskFlow.Migrations.Initial.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ASP.NET_09_TaskFlow.Migrations.Initial.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:ASP.NET_09_TaskFlow.Migrations.Initial.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>
