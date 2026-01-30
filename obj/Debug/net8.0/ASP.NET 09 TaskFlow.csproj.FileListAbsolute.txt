@@ -171,3 +171,4 @@ C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 09 TaskFlow\obj\Debug\net8.0\ASP.
 C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 09 TaskFlow\obj\Debug\net8.0\ref\ASP.NET 09 TaskFlow.dll
 C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 09 TaskFlow\bin\Debug\net8.0\ASP.NET 09 TaskFlow.xml
 C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 09 TaskFlow\obj\Debug\net8.0\ASP.NET 09 TaskFlow.xml
+C:\Users\vuqar\source\repos\APS.NET 01\ASP.NET 09 TaskFlow\obj\Debug\net8.0\ASP.NET 09 TaskFlow.sourcelink.json
